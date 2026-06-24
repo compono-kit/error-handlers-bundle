@@ -1,0 +1,22 @@
+{
+	"name": "compono-kit/error-handlers-bundle",
+	"description": "Bundle of error handlers",
+	"minimum-stability": "dev",
+	"prefer-stable": true,
+	"license": "proprietary",
+	"authors": [
+		{
+			"name": "Benjamin Bruska",
+			"email": "benjamin.bruska@your-coder.de"
+		}
+	],
+	"require": {
+		"php": ">=8.1",
+		"compono-kit/sentry-client": "^1.0.0",
+		"compono-kit/error-handlers": "^1.0.0",
+		"compono-kit/file-error-handler": "^1.0.0",
+		"compono-kit/error-handler-adapters": "^1.0.0",
+		"compono-kit/sentry-error-handler": "^1.0.0"
+	}
+}
+
