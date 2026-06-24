@@ -8,5 +8,5 @@ Bundle of error-handler interface and implementations
 * compono-kit/sentry-client
 * compono-kit/error-handlers
 * compono-kit/file-error-handler
-* compono-kit/error-handlers-bundle
+* compono-kit/error-handler-adapters
 * compono-kit/sentry-error-handler
